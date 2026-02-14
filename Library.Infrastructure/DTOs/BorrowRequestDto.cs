@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Library.Application.DTOs
+{
+   
+        public class BorrowRequestDto
+        {
+            public int Id { get; set; }
+            public int BookId { get; set; }
+            public int UserId { get; set; }
+        public string username { get; set; }
+            public DateTime BorrowDate { get; set; }
+            public DateTime ReturnDate { get; set; }
+            public string Status { get; set; } = "Pending";
+        }
+
+        public class CreateBorrowRequestDto
+        {
+            public int BookId { get; set; }
+            public int UserId { get; set; }
+        public string username { get; set; }
+
+        public int Days { get; set; } 
+        }
+
+        public class UpdateBorrowRequestStatusDto
+        {
+            public int Id { get; set; }
+            public string Status { get; set; } = "";
+        }
+    }

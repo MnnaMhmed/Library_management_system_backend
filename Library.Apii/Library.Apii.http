@@ -1,0 +1,6 @@
+@Library.Apii_HostAddress = http://localhost:5079
+
+GET {{Library.Apii_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
